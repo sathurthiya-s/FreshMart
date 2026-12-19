@@ -26,6 +26,18 @@ FreshMart is a web-based grocery shopping platform developed using **FastAPI and
 - Database connectivity
 - Frontend and backend communication
 
+## 📸 Project Screenshots
+
+Explore the FreshMart application interface:
+
+![FreshMart Screenshot 1](screenshots/Screenshot%202026-06-04%20101356.jpg)
+
+![FreshMart Screenshot 2](screenshots/Screenshot%202026-06-04%20101551.jpg)
+
+![FreshMart Screenshot 3](screenshots/Screenshot%202026-06-04%20101607.jpg)
+
+[View All Project Screenshots](screenshots/)
+
 ## 📁 Project Structure
 
 ```text
