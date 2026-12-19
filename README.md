@@ -1,54 +1,78 @@
-\# FreshMart – Grocery Shopping Platform
+# 🛒 FreshMart – Grocery Shopping Platform
 
+## 📌 About the Project
 
+FreshMart is a web-based grocery shopping platform developed using **FastAPI and React**. It provides a user-friendly interface for grocery shopping and supports backend API integration and database connectivity.
 
-\## About
+## 🚀 Technologies Used
 
-FreshMart is a grocery shopping platform developed using FastAPI and React.
+**Backend**
+- Python
+- FastAPI
+- REST APIs
 
+**Frontend**
+- React
+- JavaScript
 
+**Database**
+- MySQL
 
-\## Technologies Used
+## ✨ Key Features
 
-\- Python
+- Grocery product management
+- User-friendly shopping interface
+- Backend API integration
+- Database connectivity
+- Frontend and backend communication
 
-\- FastAPI
+## 📁 Project Structure
 
-\- React
+```text
+FreshMart/
+│
+├── backend/
+│   └── Backend application and API development
+│
+├── frontend/
+│   └── React frontend application
+│
+├── .gitignore
+└── README.md
+```
 
-\- MySQL
+## ⚙️ Installation and Setup
 
-\- REST APIs
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/sathurthiya-s/FreshMart.git
+cd FreshMart
+```
 
+### 2. Backend Setup
 
-\## Project Structure
+```bash
+cd backend
+pip install -r requirements.txt
+```
 
-\- `backend/` – Backend application and API development
+Start the FastAPI server using the project's configured entry point.
 
-\- `frontend/` – React frontend application
+### 3. Frontend Setup
 
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
+## 👩‍💻 Author
 
-\## Features
+**Sathurthiya S**
 
-\- Grocery product management
+GitHub: https://github.com/sathurthiya-s
 
-\- User-friendly shopping interface
+---
 
-\- Backend API integration
-
-\- Database connectivity
-
-
-
-\## Installation
-
-Project setup instructions will be added here.
-
-
-
-\## Author
-
-Developed as a personal portfolio project.
-
+*This project is part of my personal development portfolio.*
